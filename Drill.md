@@ -23,11 +23,11 @@ The Drill is a powerful multitool capable of mining almost any block. It cannot 
 | Coal                  | 1000 | Trash
 | Obsidian              | 3000 | Trash
 | Emerald               | 3000 | Fortune II
-| Diamond               | 3000 | Fortune III
+| Diamond               | 3000 | Fortune II
 | Redstone              | 3000 | Magnetic
 | Lapis                 | 3000 | Aquatic (Faster Mining Underwater)
 | Amethyst              | 3000 | Silk Touch
-| Crystal Composite     | 6000 | Silk Touch
+| Crystal Composite     | 6000 | Fortune III
 | Glowstone             | 3000 | Illuminating (Lights up dark areas)
 | Quartz                | 3000 | Sharp (damage +3)
 | Uranium               | 1000 | Auto Smelt
